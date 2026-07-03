@@ -1,0 +1,5 @@
+{"question": "What is the company's refund policy window?", "expected_source": "refund_policy.txt"}
+{"question": "How many days does a customer have to request a return?", "expected_source": "refund_policy.txt"}
+{"question": "What is covered under the standard product warranty?", "expected_source": "warranty_policy.txt"}
+{"question": "Who should employees contact for IT support issues?", "expected_source": "it_support_faq.txt"}
+{"question": "What is the process for requesting time off?", "expected_source": "hr_time_off_policy.txt"}

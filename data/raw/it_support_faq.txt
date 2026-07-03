@@ -1,0 +1,6 @@
+IT Support FAQ
+
+For password resets, use the self-service portal at portal.company.com.
+For hardware issues, submit a ticket to the IT helpdesk via the internal
+ticketing system. Urgent outages should be reported directly to the
+on-call engineer through the #it-oncall Slack channel.

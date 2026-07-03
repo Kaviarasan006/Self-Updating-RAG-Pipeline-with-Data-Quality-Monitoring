@@ -1,0 +1,18 @@
+{
+  "hr_time_off_policy.txt": {
+    "hash": "1bc2f5071e04695fb8fc5f0b381fda7a85a4aef4337c028831a1263074219eea",
+    "last_ingested_at": "2026-07-03T14:33:47.525077+00:00"
+  },
+  "it_support_faq.txt": {
+    "hash": "5d47de37739da4f69b959baa798bfb7466fc88ec776e45252aa7e8b8b927dd5e",
+    "last_ingested_at": "2026-07-03T14:33:47.525077+00:00"
+  },
+  "refund_policy.txt": {
+    "hash": "44fe82fbeffff441ef4a64e6d67ea4cc9b23469911496066eab88907cab3db76",
+    "last_ingested_at": "2026-07-03T14:33:47.525077+00:00"
+  },
+  "warranty_policy.txt": {
+    "hash": "a6a547dcc10476cdaf26d2211f687bc3e2a442b1765de9c4c088c4abc6018dfb",
+    "last_ingested_at": "2026-07-03T14:33:47.525077+00:00"
+  }
+}
