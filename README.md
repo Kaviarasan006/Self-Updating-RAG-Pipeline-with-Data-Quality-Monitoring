@@ -125,15 +125,3 @@ streamlit run app/streamlit_app.py
 To run on a real schedule, point Airflow at `airflow_dags/rag_refresh_dag.py`
 (set `AIRFLOW_HOME` and drop the file in your `dags/` folder), or replace the
 DAG with a simple cron job calling the same four scripts in order.
-
-## What this demonstrates on a resume
-
-- Incremental ingestion (hashing/dedup) instead of full reprocessing
-- Data quality gates before data enters a retrieval system
-- Embedding/data drift detection — a concept usually only seen in MLOps
-- Automated retrieval evaluation (precision/recall/faithfulness) tracked
-  over time, not just a one-time eval
-- Orchestration (Airflow DAG) and a lightweight metrics store, i.e. the
-  "data engineering" half of an AI/data hybrid role
-- A user-facing chat app plus an internal monitoring dashboard, showing you
-  can build for both end users and stakeholders/ops
